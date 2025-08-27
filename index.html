@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Портфолио – Фронтенд разработчик</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- Header -->
+  <header class="bg-white shadow-md sticky top-0">
+    <div class="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold">Твоё Имя</h1>
+      <nav class="space-x-4">
+        <a href="#about" class="hover:text-blue-500">Обо мне</a>
+        <a href="#projects" class="hover:text-blue-500">Проекты</a>
+        <a href="#contacts" class="hover:text-blue-500">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="max-w-4xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-semibold mb-4">Обо мне</h2>
+    <p class="text-lg">
+      Я фронтенд-разработчик, специализируюсь на <span class="font-semibold">Vue, Nuxt, React</span>.
+      Умею работать с Tailwind, PrimeVue, TypeScript. Люблю делать быстрые и красивые интерфейсы.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="bg-white py-12">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-2xl font-semibold mb-6">Мои проекты</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+
+        <!-- Project card -->
+        <div class="bg-gray-50 shadow rounded-lg overflow-hidden">
+          <img src="https://via.placeholder.com/600x300" alt="project" class="w-full">
+          <div class="p-4">
+            <h3 class="text-lg font-bold">Проект 1</h3>
+            <p class="text-sm text-gray-600">Описание проекта в 2–3 предложения.</p>
+            <div class="mt-3 flex space-x-4">
+              <a href="#" class="text-blue-500 hover:underline">Демо</a>
+              <a href="#" class="text-blue-500 hover:underline">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project card -->
+        <div class="bg-gray-50 shadow rounded-lg overflow-hidden">
+          <img src="https://via.placeholder.com/600x300" alt="project" class="w-full">
+          <div class="p-4">
+            <h3 class="text-lg font-bold">Проект 2</h3>
+            <p class="text-sm text-gray-600">Описание проекта в 2–3 предложения.</p>
+            <div class="mt-3 flex space-x-4">
+              <a href="#" class="text-blue-500 hover:underline">Демо</a>
+              <a href="#" class="text-blue-500 hover:underline">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacts -->
+  <section id="contacts" class="max-w-4xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-semibold mb-4">Контакты</h2>
+    <ul class="space-y-2">
+      <li>📧 Email: <a href="mailto:you@example.com" class="text-blue-500">you@example.com</a></li>
+      <li>💼 GitHub: <a href="https://github.com/yourname" class="text-blue-500">github.com/yourname</a></li>
+      <li>💬 Telegram: <a href="https://t.me/yourname" class="text-blue-500">@yourname</a></li>
+      <li>🔗 LinkedIn: <a href="https://linkedin.com/in/yourname" class="text-blue-500">linkedin.com/in/yourname</a></li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-200 py-4 text-center text-sm">
+    © 2025 Твоё Имя. Все права защищены.
+  </footer>
+
+</body>
+</html>
